@@ -1,9 +1,13 @@
-- 👋 Hi, I’m @MichelleSantana-Skywalker
-- 👀 I’m interested in games and web design 
-- 📫 How to reach me email: mchllwinchester@gmail.com 
+# NutriSave
 
-<!---
-MichelleSantana-Skywalker/MichelleSantana-Skywalker is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Uma interface de painel para **NutriSave: Prato & Bolso Inteligente**, unindo planejamento alimentar e controle de orçamento.
 
+## Abrir o projeto
+
+O projeto é uma página estática sem dependências ou etapa de compilação.
+
+```bash
+python3 -m http.server 8000
+```
+
+Depois, acesse `http://localhost:8000`.
